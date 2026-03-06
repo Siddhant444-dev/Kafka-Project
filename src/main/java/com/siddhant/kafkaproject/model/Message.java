@@ -1,4 +1,15 @@
-package com.siddhant.kafkaproject;
+package com.siddhant.kafkaproject.model;
 
-public class message {
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class Message {
+    private String id;
+    private String messageContent;
+    private String sender;
+
 }
